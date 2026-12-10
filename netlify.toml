@@ -1,0 +1,30 @@
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+# Rewrite (status 200, not a redirect) so /api/donghive/* is served by the
+# donghive function while keeping the original path in event.path.
+[[redirects]]
+  from = "/api/donghive/*"
+  to = "/.netlify/functions/donghive/:splat"
+  status = 200
+
+[[redirects]]
+  from = "/api/donghive"
+  to = "/.netlify/functions/donghive"
+  status = 200
+
+[[redirects]]
+  from = "/api/img"
+  to = "/.netlify/functions/img"
+  status = 200
+
+[[redirects]]
+  from = "/api/animexin/*"
+  to = "/.netlify/functions/animexin/:splat"
+  status = 200
+
+[[redirects]]
+  from = "/api/animexin"
+  to = "/.netlify/functions/animexin"
+  status = 200

@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/api/donghive", "destination": "/api/proxy" },
+    { "source": "/api/donghive/:path*", "destination": "/api/proxy?path=:path*" },
+    { "source": "/api/animexin/:path*", "destination": "/api/proxy?src=animexin&path=:path*" }
+  ]
+}

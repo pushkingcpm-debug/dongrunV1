@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0c">
+<title>DongRun — Nonton Donghua Sub Indo</title>
+<meta name="description" content="DongRun, nonton donghua subtitle Indonesia: ongoing, completed, upcoming, jadwal rilis, dan pencarian cepat.">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/splash-bg.webp" type="image/webp">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Splash: layar pertama saat aplikasi dibuka. Latar belakang = img/splash-bg.jpg (jangan dihapus) -->
+<div class="splash" id="splash">
+  <picture class="splash-bg">
+    <source srcset="img/splash-bg.webp" type="image/webp">
+    <img src="img/splash-bg.jpg" alt="DongRun — Nonton Donghua Tanpa Batas" fetchpriority="high">
+  </picture>
+  <div class="splash-load"><div class="ring"></div><span>Memuat...</span></div>
+</div>
+
+<div class="shell" id="shell">
+  <header class="topbar" id="topbar">
+    <a href="#/" class="top-logo" aria-label="DongRun"><img src="img/logo.png" alt="DongRun"></a>
+    <div class="top-actions">
+      <a class="icon-btn" href="#/explore?focus=1" aria-label="Cari"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></svg></a>
+      <a class="icon-btn" href="#/schedule" aria-label="Jadwal & pengingat"><svg viewBox="0 0 24 24"><path d="M6 9a6 6 0 1 1 12 0c0 6 2.5 7.5 2.5 7.5h-17S6 15 6 9zM10 20a2 2 0 0 0 4 0"/></svg><i class="dot"></i></a>
+    </div>
+  </header>
+
+  <main id="app" class="app"></main>
+
+  <nav class="tabbar" id="tabbar">
+    <a href="#/" data-tab="home"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a>
+    <a href="#/explore" data-tab="explore"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg><span>Explore</span></a>
+    <a href="#/watchlist" data-tab="watchlist"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="17" rx="2"/><path d="M8 2v4M16 2v4M4 10h16M9 15l2 2 4-4"/></svg><span>Watchlist</span></a>
+    <a href="#/schedule" data-tab="schedule"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 11h16"/></svg><span>Jadwal</span></a>
+    <a href="#/profile" data-tab="profile"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><span>Profile</span></a>
+  </nav>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/store.js"></script>
+<script src="js/render.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
